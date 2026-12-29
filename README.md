@@ -38,9 +38,10 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 
 ## Connect to database
 
-If you want to have accesss to the database you must install vercel and upstash/radis to your machine (with chocolatey: choco install vercel). Install radis with for example
+If you want to have accesss to the database you must install vercel and upstash/redis to your machine (with chocolatey: choco install vercel). Install redis with for example
 
 ```bash
+vercel login
 npm install @upstash/redis
 ```
  Request an Invite for team ngns-test-stuff and authorize your install with your account.
